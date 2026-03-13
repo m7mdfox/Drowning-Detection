@@ -1,0 +1,36 @@
+# ── Core Computer Vision ────────────────────────────────────────────────────
+ultralytics>=8.0.0          # YOLOv8 detection with CUDA support
+opencv-python==4.8.1.78
+Pillow>=10.2.0
+
+# ── Pose Estimation ─────────────────────────────────────────────────────────
+mediapipe>=0.10.0           # 17-keypoint pose estimation (CPU, very fast)
+
+# ── Multi-Person Tracking ────────────────────────────────────────────────────
+supervision>=0.18.0         # ByteTrack wrapper + utilities
+lap>=0.4.0                  # ByteTrack linear assignment solver
+
+# ── Machine Learning ─────────────────────────────────────────────────────────
+torch>=2.2.0                # PyTorch (install CUDA version manually if needed)
+torchvision>=0.17.0
+numpy>=1.22.0
+scikit-learn>=1.0.2
+joblib>=1.3.2
+
+# ── Dataset Downloads ────────────────────────────────────────────────────────
+kagglehub>=0.3.0
+roboflow>=1.1.0
+
+# ── Alert / Sound ────────────────────────────────────────────────────────────
+playsound==1.3.0
+
+# ── Image Augmentation ───────────────────────────────────────────────────────
+albumentations>=1.3.1
+
+# ── Utilities ──────────────────────────────────────────────────────────────
+requests>=2.32.2
+tqdm>=4.65.0
+PyYAML>=6.0.1
+
+# NOTE: For CUDA (RTX 4050), install PyTorch with CUDA 12.1:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121

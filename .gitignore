@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv*/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Model weights (large files)
+*.pt
+*.pth
+*.pkl
+*.weights
+
+# YOLO config (if downloaded)
+yolov3.cfg
+yolov3.txt
+
+# Training runs/outputs
+runs/
+
+# Datasets (large)
+datasets/
+
+# cvlib cache
+cvlib/__pycache__/
+cvlib/resources/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Incidents (generated at runtime)
+incidents/
